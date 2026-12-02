@@ -1283,38 +1283,26 @@ window.REQUIREMENTS = [
     "title": "Direitos sobre artefatos e produtos produzidos na contratação",
     "nature": "Obrigação normativa",
     "summary": "Examinar a titularidade e a cessão dos direitos relativos aos artefatos e produtos cuja criação ou alteração seja objeto da relação contratual.",
-    "materialization": "Termo de Referência e contrato.",
-    "source": "IN SGD/ME nº 94/2022",
-    "provision": "IN nº 94, art. 17, I, h, e II, h; Lei nº 14.133, art. 93, caput e §§ 1º–2º",
-    "sourceUrl": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/processo-de-contratacao-de-solucoes-de-tic-regido-pela-lei-ndeg-14-133-de-2021",
+    "materialization": "Instrumentos de planejamento e contratação aplicáveis, inclusive Termo de Referência e contrato, quando cabíveis.",
+    "source": "Lei nº 14.133/2021; IN SGD/ME nº 94/2022",
+    "provision": "Lei nº 14.133, art. 93, caput e §§ 1º–2º; IN nº 94, arts. 1º, § 1º, e 17, I, h, e II, h",
+    "sourceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
     "activationText": "Este requisito foi apresentado porque foi informado que a contratação prevê criação ou alteração de software, código-fonte, documentação, modelos de dados ou bases de dados.",
-    "explanation": "A IN nº 94 disciplina titularidade e cessão dos artefatos produzidos. Quando incidir o art. 93 da Lei nº 14.133, exige-se cessão dos direitos patrimoniais, com a hipótese específica de dispensa do § 2º para pesquisa e desenvolvimento científico, tecnológico ou de inovação. Uma justificativa genérica baseada na IN não afasta a exigência legal.",
-    "humanReview": "Deve-se verificar a natureza dos artefatos envolvidos, a existência de componentes preexistentes ou de terceiros e eventual justificativa para solução distinta da regra prevista na IN.",
+    "explanation": "O art. 93 da Lei nº 14.133/2021 exige a cessão dos direitos patrimoniais nas contratações de projetos ou serviços técnicos especializados abrangidas pelo dispositivo, inclusive as que contemplem desenvolvimento de software. O § 2º prevê hipótese específica de dispensa da cessão em atividades de pesquisa e desenvolvimento científico, tecnológico ou de inovação. A dispensa de licitação por valor não afasta, por si só, o art. 93. Quando adotada ou exigida a aplicação integral da IN nº 94, seu art. 17 também disciplina a titularidade e a cessão dos direitos sobre os artefatos produzidos. A justificativa prevista na IN não afasta eventual obrigação legal.",
+    "humanReview": "Verificar o enquadramento do objeto no art. 93, a natureza dos artefatos, os componentes preexistentes ou de terceiros, eventual hipótese do § 2º e a incidência específica do art. 17 da IN nº 94.",
     "sourceIds": [
-      "IN94",
-      "L14133"
+      "L14133",
+      "IN94"
     ],
     "rule": {
       "allOf": [
         {
-          "allOf": [
-            {
-              "allOf": [
-                {
-                  "questionId": "sisp_scope",
-                  "equals": "yes"
-                },
-                {
-                  "questionId": "process_context",
-                  "equals": "current"
-                }
-              ]
-            },
-            {
-              "questionId": "in94_mode",
-              "equals": "full"
-            }
-          ]
+          "questionId": "sisp_scope",
+          "equals": "yes"
+        },
+        {
+          "questionId": "process_context",
+          "equals": "current"
         },
         {
           "questionId": "software_creation",
@@ -1322,9 +1310,9 @@ window.REQUIREMENTS = [
         }
       ]
     },
-    "scope": "Contratações de TIC no SISP; art. 1º, § 1º: facultatividade parcial nas dispensas por valor.",
-    "validity": "Vigente desde 01/02/2023; art. 45. Procedimentos dos regimes anteriores permanecem na IN nº 1/2019.",
-    "conditionNote": "Criação ou alteração de artefatos; examinar o enquadramento no art. 93. Não presumir cessão do software preexistente apenas licenciado.",
+    "scope": "Novas contratações de TIC no SISP sob a Lei nº 14.133/2021; o art. 17 da IN nº 94 tem incidência condicionada à aplicação dessa disposição.",
+    "validity": "Lei nº 14.133/2021 vigente; IN nº 94 vigente desde 01/02/2023, observadas as regras de aplicação e transição.",
+    "conditionNote": "A criação ou alteração de artefatos aciona o exame do art. 93, inclusive na dispensa por valor sem adoção integral da IN nº 94. A incidência do art. 17 da IN depende de seu regime de aplicação. Não se presume cessão de software preexistente apenas licenciado.",
     "evidence": "Registrar a análise do requisito, o dispositivo consultado, o responsável funcional e o instrumento em que a decisão será materializada.",
     "verifiedAt": "2026-12-02"
   },
