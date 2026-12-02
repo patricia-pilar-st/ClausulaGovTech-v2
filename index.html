@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CláusulaGovTech</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="requirements.js" defer></script>
+  <script src="engine.js" defer></script>
+  <script src="scenarios.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Ir para o conteúdo</a>
+  <noscript><p class="notice-card">Ative o JavaScript para utilizar a ferramenta.</p></noscript>
+
+  <header class="topbar">
+    <div class="topbar-content">
+      <a href="#" class="brand" id="brand-home">
+        <span class="brand-mark">CG</span>
+
+        <span class="brand-text">
+          <strong>CláusulaGovTech</strong>
+          <small>Apoio à análise de contratações públicas de tecnologia</small>
+        </span>
+      </a>
+
+      <span class="prototype-label">Protótipo acadêmico</span>
+    </div>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button data-screen="home" aria-current="page">Início</button>
+      <button data-screen="matrix">Matriz e fontes</button>
+      <button data-screen="scenarios">Cenários</button>
+      <button data-screen="methodology">Como funciona</button>
+    </nav>
+  </header>
+
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- TELA INICIAL -->
+    <section id="home-screen" class="screen active">
+
+      <div class="hero">
+
+        <div class="hero-content">
+
+          <p class="eyebrow">
+            Contratações públicas de TIC · SISP
+          </p>
+
+          <h1>
+            Identifique matérias contratuais relevantes a partir das características da contratação.
+          </h1>
+
+          <p class="hero-description">
+            O CláusulaGovTech organiza requisitos jurídicos e institucionais aplicáveis
+            às contratações de soluções de Tecnologia da Informação e Comunicação,
+            com indicação da fonte, do âmbito de aplicação e da condição que determinou
+            cada resultado.
+          </p>
+
+          <div class="hero-actions">
+            <button id="start-analysis" class="btn btn-primary">
+              Nova análise
+            </button>
+
+            <button id="open-methodology" class="btn btn-secondary">
+              Como funciona
+            </button>
+          </div>
+
+        </div>
+
+
+        <aside class="scope-card">
+
+          <span class="scope-label">Escopo desta versão</span>
+
+          <h2>SISP · Poder Executivo federal</h2>
+
+          <p>
+            Contratações de soluções de TIC compreendidas no âmbito de aplicação
+            da IN SGD/ME nº 94/2022.
+          </p>
+
+          <div class="scope-divider"></div>
+
+          <p class="scope-note">
+            Fontes específicas serão consideradas apenas quando as características
+            da contratação estiverem compreendidas em seu respectivo âmbito de aplicação.
+          </p>
+
+        </aside>
+
+      </div>
+      <p class="base-stamp">Versão 2.0.0 · Base consultada em 02/12/2026 · Processamento local, sem IA na triagem</p>
+      <section class="principles-section">
+
+        <div class="section-heading">
+          <span class="section-number">01</span>
+
+          <div>
+            <p class="eyebrow">Estrutura da análise</p>
+            <h2>Do fato informado ao fundamento apresentado</h2>
+          </div>
+        </div>
+
+
+        <div class="principles-grid">
+
+          <article class="principle-card">
+            <span class="principle-number">1</span>
+            <h3>Características da contratação</h3>
+            <p>
+              O usuário informa dados objetivos sobre a solução tecnológica e
+              sobre a forma prevista para sua contratação.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-number">2</span>
+            <h3>Regras determinísticas</h3>
+            <p>
+              As respostas ativam regras previamente definidas e vinculadas
+              à matriz de requisitos do protótipo.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-number">3</span>
+            <h3>Resultado rastreável</h3>
+            <p>
+              Cada matéria apresentada permanece associada à condição de incidência
+              e à fonte que fundamenta sua inclusão.
+            </p>
+          </article>
+
+        </div>
+
+      </section>
+
+
+      <section class="notice-card">
+
+        <div class="notice-icon">!</div>
+
+        <div>
+          <h2>Revisão humana necessária</h2>
+
+          <p>
+            O resultado identifica matérias contratuais a partir do escopo normativo
+            incorporado ao protótipo. Não constitui parecer jurídico, certificação de
+            conformidade ou declaração de regularidade da contratação. A revisão humana
+            permanece necessária.
+          </p>
+        </div>
+
+      </section>
+
+    </section>
+
+
+    <!-- ORIENTAÇÕES DE USO -->
+    <section id="methodology-screen" class="screen">
+      <button class="back-button" data-back="home">← Voltar ao início</button>
+      <div class="content-container methodology-content">
+        <p class="eyebrow">Orientações de uso</p>
+        <h1>Como funciona</h1>
+        <p class="lead">Identifique matérias contratuais pertinentes ao caso informado e consulte os respectivos fundamentos.</p>
+        <h2>Escopo da análise</h2>
+        <p>A ferramenta abrange matérias selecionadas em novas contratações de TIC realizadas por órgãos e entidades integrantes do SISP do Poder Executivo federal, sob a Lei nº 14.133/2021. Contratos anteriores, outros regimes e situações fora desse recorte exigem análise específica.</p>
+        <h2>Utilização</h2>
+        <ol><li>Inicie uma nova análise e responda às perguntas conforme as características conhecidas da contratação.</li><li>Consulte as indicações, seus fundamentos e as condições de incidência.</li><li>Revise as informações pendentes e registre as observações pertinentes. Exporte ou imprima os resultados, se necessário.</li></ol>
+        <h2>Interpretação dos resultados</h2>
+        <p><strong>Acionada:</strong> a condição prevista na regra foi satisfeita. <strong>Pendente:</strong> faltam informações para avaliar a condição. <strong>Não acionada:</strong> a condição da regra não foi satisfeita pelas respostas informadas.</p>
+        <p>A matriz distingue obrigações normativas, orientações institucionais, referências comparadas e propostas de governança. Consulte sempre o fundamento, o âmbito e as ressalvas de cada indicação.</p>
+        <h2>Limites e proteção das informações</h2>
+        <p>Os resultados são produzidos por regras determinísticas previamente definidas, sem uso de IA na análise. A base é seletiva, tem como referência 02/12/2026 e não se atualiza automaticamente. A ferramenta não certifica a regularidade da contratação nem substitui a apreciação jurídica do caso concreto.</p>
+        <p>As respostas e anotações permanecem na memória da aba e são perdidas ao recarregar ou fechar a página. A alteração de respostas elimina as anotações anteriores. Não inclua dados pessoais, credenciais ou informações sigilosas; preserve os arquivos exportados de acordo com as regras de guarda aplicáveis. A hospedagem pode manter registros de acesso.</p>
+      </div>
+    </section>
+
+    <section id="matrix-screen" class="screen">
+      <p class="eyebrow">Base normativa · 02/12/2026</p><h1>Matriz de requisitos e fontes</h1>
+      <p class="lead">Consulte o fundamento e as condições antes de usar uma indicação. A matriz é seletiva e não substitui o exame do processo.</p>
+      <div class="matrix-controls"><label>Buscar tema, dispositivo ou código<input id="matrix-search" type="search" placeholder="Ex.: IA, art. 20, portabilidade"></label><label>Natureza<select id="matrix-nature"><option value="">Todas</option><option>Obrigação normativa</option><option>Orientação institucional</option><option>Referência comparada</option><option>Proposta de governança</option></select></label><button id="export-matrix" class="btn btn-secondary">Exportar matriz CSV</button></div>
+      <p id="matrix-count" role="status" aria-live="polite"></p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de requisitos, com rolagem horizontal"><table class="normative-table"><caption>Regras da versão 2.0.0</caption><thead><tr><th>ID e tema</th><th>Natureza</th><th>Fundamento</th><th>Condição e alcance</th><th>Materialização</th></tr></thead><tbody id="matrix-body"></tbody></table></div>
+      <h2 class="section-title">Fontes e âmbito de aplicação</h2><p>As fontes contextuais também aparecem abaixo; sua presença não significa que produzam uma regra obrigatória.</p><div id="sources-list"></div>
+    </section>
+    <section id="scenarios-screen" class="screen">
+      <p class="eyebrow">Demonstração</p><h1>Cenários para explorar a triagem</h1>
+      <p class="lead">Casos fictícios, sem dados de contratos reais. Abrir um cenário substitui as respostas e anotações atuais. Use “Revisar respostas” para experimentar outras condições.</p>
+      <div id="scenarios-list" class="scenarios-grid"></div>
+    </section>
+
+    <!-- QUESTIONÁRIO -->
+    <section id="analysis-screen" class="screen">
+
+      <div class="analysis-header">
+
+        <button class="back-button" data-back="home">
+          ← Voltar ao início
+        </button>
+
+        <div class="analysis-progress">
+          <span id="progress-label" aria-live="polite">Etapa 1</span>
+
+          <div class="progress-track">
+            <div id="progress-bar"></div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="analysis-layout">
+
+        <aside class="analysis-sidebar">
+
+          <p class="eyebrow">Nova análise</p>
+
+          <h2>Características da contratação</h2>
+
+          <p>
+            Responda apenas com base nas características conhecidas do caso.
+            As perguntas seguintes poderão mudar conforme suas respostas.
+          </p>
+
+          <div class="sidebar-status">
+            <span class="status-dot"></span>
+            Regras locais e determinísticas
+          </div>
+
+        </aside>
+
+
+        <section class="question-panel">
+
+          <div id="question-container">
+            <!-- As perguntas serão inseridas pelo JavaScript -->
+          </div>
+
+          <div class="question-actions">
+
+            <button id="previous-question" class="btn btn-secondary">
+              Anterior
+            </button>
+
+            <button id="next-question" class="btn btn-primary">
+              Continuar
+            </button>
+
+          </div>
+
+        </section>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESULTADOS -->
+    <section id="results-screen" class="screen">
+
+      <div class="results-header">
+
+        <div>
+          <p class="eyebrow">Resultado da análise</p>
+          <h1>Matérias que demandam exame</h1>
+
+          <p>
+            Os resultados abaixo decorrem das respostas fornecidas e das regras
+            registradas na versão atual da matriz.
+          </p>
+        </div>
+
+        <button id="new-analysis" class="btn btn-secondary">
+          Nova análise
+        </button>
+
+      </div>
+<section id="analysis-summary" class="analysis-summary">
+  <!-- O resumo será inserido pelo JavaScript -->
+</section>
+
+      <div class="results-layout">
+
+        <section id="results-container" class="results-list">
+          <!-- Os requisitos serão inseridos pelo JavaScript -->
+        </section>
+
+
+        <aside class="trace-panel">
+
+          <p class="eyebrow">Rastro da Análise</p>
+
+          <h2>Como este resultado foi produzido?</h2>
+
+          <p>
+            Cada indicação pode ser reconstruída a partir da resposta fornecida,
+            da regra acionada e da fonte correspondente.
+          </p>
+
+          <p class="local-note">Respostas apenas nesta aba. Exporte antes de fechar ou alterar a análise.</p>
+          <button id="open-trace" class="btn btn-secondary btn-full">
+            Ver rastro completo
+          </button>
+
+        </aside>
+
+      </div>
+
+
+      <div class="results-actions">
+
+        <button id="edit-answers" class="btn btn-secondary">
+          Revisar respostas
+        </button>
+
+        <button id="export-analysis" class="btn btn-secondary">Exportar análise e rastro (JSON)</button>
+        <button id="print-results" class="btn btn-primary">
+          Imprimir / salvar em PDF
+        </button>
+
+      </div>
+
+
+      <section class="notice-card results-notice">
+
+        <div class="notice-icon">!</div>
+
+        <div>
+          <h2>Limite do resultado</h2>
+
+          <p>
+            O resultado identifica matérias contratuais a partir do escopo normativo
+            incorporado ao protótipo. Não constitui parecer jurídico, certificação de
+            conformidade ou declaração de regularidade da contratação. A revisão humana
+            permanece necessária.
+          </p>
+        </div>
+
+      </section>
+
+    </section>
+
+  </main>
+
+
+  <!-- JANELA DO RASTRO -->
+  <div id="trace-modal" class="modal" aria-hidden="true">
+
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="trace-title">
+
+      <div class="modal-header">
+
+        <div>
+          <p class="eyebrow">Rastreabilidade</p>
+          <h2 id="trace-title">Rastro da Análise</h2>
+        </div>
+
+        <button class="modal-close" data-close-modal aria-label="Fechar">
+          ×
+        </button>
+
+      </div>
+
+
+      <div id="trace-content" class="modal-body">
+        <!-- O rastro será inserido pelo JavaScript -->
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <footer>
+
+    <div class="footer-content">
+
+      <div>
+        <strong>CláusulaGovTech</strong>
+        <p>Protótipo acadêmico · v2.0.0</p>
+      </div>
+
+      <p>
+        Ferramenta de apoio à análise. Revisão humana necessária.
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
